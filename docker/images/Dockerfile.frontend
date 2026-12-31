@@ -1,4 +1,4 @@
-FROM dhi.io/nginx:1.31.11-debian13-dev@sha256:23ff8442703b86babb82af37d796ebd73774c2814f23a4a1e7759ce79f5d0513
+FROM dhi.io/nginx:1.31.11-debian13-dev@sha256:191c127daaa7ef71e9602a3d89513dd76abbe3c6c82a3302c00c74ab2c87d885
 LABEL maintainer="Penpot <docker@penpot.app>"
 
 ENV DEBIAN_FRONTEND=noninteractive

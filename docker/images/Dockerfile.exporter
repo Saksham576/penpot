@@ -1,4 +1,4 @@
-FROM dhi.io/node:24.24.0-debian13-dev@sha256:cf3822110770ad4c3b7b9d1895c95a65b7c00f0c4114159bdc03f4c0b4da937a
+FROM dhi.io/node:24.24.0-debian13-dev@sha256:05e498326f85fb3e4068ee066501ea4e92034d9f264276a388450002799763f2
 LABEL maintainer="Penpot <docker@penpot.app>"
 
 ENV LANG=en_US.UTF-8 \
